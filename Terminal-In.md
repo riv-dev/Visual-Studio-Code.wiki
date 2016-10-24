@@ -1,0 +1,1 @@
+View > Integrate Terminal Ctr + `)
