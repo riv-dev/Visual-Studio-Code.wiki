@@ -1,3 +1,4 @@
 # Các bí kíp 
 
-[[ Sử dụng Terminal trong VSC | Terminal-In ]]
+1. [[ Sử dụng Terminal trong VSC | Terminal-In ]]
+2. [[ Setting riêng cho dự án | Workspace-setting ]]
