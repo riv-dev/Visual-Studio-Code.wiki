@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/robertohuertasm/vscode-icons/master/screenshot_folders.png)
 
-1. Cmd+Shift+P
+1. `Cmd+Shift+P`
 2. Type `Extensions`
 3. Select `Extensions: Install Extensions`
 4. Search `vscode-icons`
