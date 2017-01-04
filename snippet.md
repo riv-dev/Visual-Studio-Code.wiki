@@ -1,6 +1,7 @@
 1. Go to User Snippets: `Code/Preferences/User Snippet`
 2. Select language in dropdown box, for examples `sass`
-3. Create a simple snippet```
+3. Create a simple snippet
+```
     "Comment": {
         "prefix": "com",
         "body": [
