@@ -1,5 +1,5 @@
-1. Go to User Snippets
-2. Select language
+1. Go to User Snippets: `Code/Preferences/User Snippet`
+2. Select language in dropdown box, for examples `sass`
 3. Create a simple snippet
 
 ```json
