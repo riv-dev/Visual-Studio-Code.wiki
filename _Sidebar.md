@@ -7,4 +7,5 @@
 5. [[ Editor Config | editor-config ]]
 6. [[ Snippet | snippet ]]
 7. [[ File template | file-template ]]
+8. [[ Run VS Code from the terminal| Run VS Code from the terminal]]
 
