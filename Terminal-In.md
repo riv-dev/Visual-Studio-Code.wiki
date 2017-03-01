@@ -1,1 +1,3 @@
-View > Integrate Terminal Ctr + `)
+View > Integrate Terminal 
+or 
+`Ctr + `)`
