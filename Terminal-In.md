@@ -1,3 +1,5 @@
 View > Integrate Terminal 
-or 
-` Ctr + ` `
+or use command line
+``` 
+Ctr + ` 
+```
