@@ -1,5 +1,5 @@
 View > Integrate Terminal 
-or use command line
+or use shortcut
 ``` 
 Ctr + ` 
 ```
